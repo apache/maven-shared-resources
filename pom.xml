@@ -40,8 +40,8 @@
     <url>https://github.com/apache/maven-shared-resources/tree/${project.scm.tag}</url>
   </scm>
   <issueManagement>
-    <system>jira</system>
-    <url>https://issues.apache.org/jira/issues/?jql=project+%3D+MSHARED+AND+component+%3D+maven-shared-resources</url>
+    <system>GitHub</system>
+    <url>https://github.com/apache/maven-shared-resources/issues</url>
   </issueManagement>
   <ciManagement>
     <system>GitHub</system>
