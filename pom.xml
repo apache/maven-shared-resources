@@ -28,7 +28,7 @@
   </parent>
 
   <artifactId>maven-shared-resources</artifactId>
-  <version>7-SNAPSHOT</version>
+  <version>7</version>
 
   <name>Apache Maven Shared Resources</name>
   <description>A collection of templates that are specific to the Maven project.</description>
@@ -36,7 +36,7 @@
   <scm>
     <connection>scm:git:https://gitbox.apache.org/repos/asf/maven-shared-resources.git</connection>
     <developerConnection>scm:git:https://gitbox.apache.org/repos/asf/maven-shared-resources.git</developerConnection>
-    <tag>HEAD</tag>
+    <tag>maven-shared-resources-7</tag>
     <url>https://github.com/apache/maven-shared-resources/tree/${project.scm.tag}</url>
   </scm>
   <issueManagement>
@@ -55,7 +55,7 @@
   </distributionManagement>
 
   <properties>
-    <project.build.outputTimestamp>2024-06-08T09:39:35Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-12T14:34:27Z</project.build.outputTimestamp>
   </properties>
 
   <build>
