@@ -55,3 +55,5 @@ repository first, then update `version.maven-shared-resources` in the parent POM
 ```shell
 mvn verify
 ```
+
+See [AGENTS.md](AGENTS.md) for project-specific regression checks.
